@@ -18,7 +18,7 @@ Twyman's Law is a useful heuristic that encourages **double checking of surprisi
 * Technical "bugs"
 
 # Sources
-* Twyman's Law, https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (LinkedIn)- - Ron Kohavi
+* Twyman's Law, https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (LinkedIn) - Ron Kohavi
 * Twyman's Law and Controlled Experiments, http://bit.ly/twymanLaw (PDF) - Ron Kohavi 
 
 
