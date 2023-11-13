@@ -1,13 +1,20 @@
 <i>"Any figure that looks interesting or different is usually wrong."<i>
 
-# Great - but what is data interesting?
+# When is data interesting?
+* Opposing directions
 * Significant results
+* Huge effects
 * Twice median? 
 
 # What to double check?
 * Interacting variables
-* Defaults
-* Mandatory fields
-* SRMS
+* Confounded variables
+* Forced behaviors: effect increases from defaults, mandatory fields, no other choices
+* SRMs
+* Measurement errors
+* Technical "bugs"
+
+# Sources
+[Twyman's Law], https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/) - Ron Kohavi
 
 
