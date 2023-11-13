@@ -7,8 +7,9 @@ _"Any figure that looks interesting or different is usually wrong."_
 Twyman's Law is a useful heuristic that encourages **double checking of surprising data**. However it doesn't go as far to make the claim that **all** surprising data is wrong - which sometimes is a common misunderstanding.
 
 # When is data interesting or surprising?
-* Opposite direction compared to historical data
-* Opposite direction compared with estimates/bets (ex: everyone thought it would be positive, but it was negative)
+* Opposing direction compared to historical data
+* Opposing direction compared with estimates/bets (ex: everyone thought it would be positive, but it was negative)
+* Opposing directions on metrics throughout a funnel (ex: adds-to-cart up, checkouts down, sales up, revenue down)
 * Extreme magnitude of effect (ex: measured effect is more than twice the median of similar historical data)
 
 # What to double check?
