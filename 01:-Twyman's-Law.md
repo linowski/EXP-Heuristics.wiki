@@ -1,3 +1,5 @@
+## How to deal with surprising data?
+
 _"The more unusual or interesting the data, the more likely they are to have been the result of an error of one kind or another."_
 
 _"Any figure that looks interesting or different is usually wrong."_
