@@ -4,6 +4,6 @@ It's a place for making our experimentation related heuristics, rules of thumb a
 
 Basically the first step to making them even better.
 
-[See the first heuristic](01:-Twyman's-Law-‐-Dealing-with-surprising-data)
+[See the first heuristic](https://github.com/linowski/EXP-Heuristics/wiki/01:-Twyman's-Law-%E2%80%90-Dealing-with-surprising-data)
 
 
