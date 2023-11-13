@@ -15,6 +15,6 @@
 * Technical "bugs"
 
 # Sources
-[Twyman's Law], https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/) - Ron Kohavi
+Twyman's Law, https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/) - Ron Kohavi
 
 
