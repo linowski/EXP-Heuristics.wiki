@@ -17,7 +17,7 @@ Twyman's Law is a useful heuristic that encourages **double checking of surprisi
 * Confounding variables
 * Forced behavior: defaults, mandatory fields, single-door choices
 * SRMs
-* Measurement errors (ex: loss of data, duplication of data)
+* Measurement errors (ex: loss of data, duplication of data; 0%'s or +100% are suspicious here)
 * Technical "bugs"
 
 # Sources
