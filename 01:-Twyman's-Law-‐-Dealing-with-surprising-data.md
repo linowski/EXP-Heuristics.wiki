@@ -1,6 +1,6 @@
 <i>"Any figure that looks interesting or different is usually wrong."<i>
 
-Twyman's Law is a useful heuristic for double checking surprising data. However it doesn't make the claim that all surprising data must be wrong.
+Twyman's Law is a useful heuristic for double checking surprising data. However it doesn't go as far to make the claim that **all** surprising data is wrong - often a common misunderstanding.
 
 # When is data interesting or surprising?
 * Opposing directions
