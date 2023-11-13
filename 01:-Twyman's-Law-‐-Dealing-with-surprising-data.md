@@ -6,13 +6,13 @@ Twyman's Law is a useful heuristic for double checking surprising data. However 
 * Opposing directions
 * Significant results
 * Extreme effects
-`asd`
+`$surprising = $median`
 * Twice median? 
 
 # What to double check?
 * Interacting variables
 * Confounded variables
-* Forced behaviors: effect increases from defaults, mandatory fields, no other choices
+* Forced behavior: defaults, mandatory fields, single-door choices
 * SRMs
 * Measurement errors
 * Technical "bugs"
