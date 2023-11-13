@@ -7,10 +7,9 @@ _"Any figure that looks interesting or different is usually wrong."_
 Twyman's Law is a useful heuristic that encourages **double checking of surprising data**. However it doesn't go as far to make the claim that **all** surprising data is wrong - which sometimes is a common misunderstanding.
 
 # When is data interesting or surprising?
-* Opposing directions
-(ex: when the measured direction is opposite to the median's direction of historical data)
-* Extreme magnitude of effect
-(ex: when measured effect is more than twice the median of historical data)
+* Opposite direction to historical median
+* Opposite direction to test estimate (everyone thought it would be positive, but it was negative)
+* Extreme magnitude of effect (ex: measured effect is more than twice the median of historical data)
 
 # What to double check?
 * Interacting variables
