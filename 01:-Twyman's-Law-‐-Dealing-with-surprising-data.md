@@ -9,9 +9,9 @@ Twyman's Law is a useful heuristic that encourages **double checking of surprisi
 # When is data interesting or surprising?
 * Opposing directions
 * Significant results
-* Extreme effects
-`$surprising = $median`
-* Twice median? 
+* Extreme magnitude of effect 
+`if (effect > median * 2) { $surprising = true;} `
+
 
 # What to double check?
 * Interacting variables
