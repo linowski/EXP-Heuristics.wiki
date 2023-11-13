@@ -1,6 +1,6 @@
 Welcome to the EXP-Heuristics wiki!
 
-It's a place for making our experimentation related heuristics, rules of thumb and best practices a little less ambiguous. More visible. 
+It's a place for making our experimentation heuristics, rules of thumb and best practices a little less ambiguous and more visible. 
 
 Basically the first step to making them even better.
 
