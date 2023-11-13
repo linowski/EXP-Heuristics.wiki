@@ -15,6 +15,7 @@
 * Technical "bugs"
 
 # Sources
-Twyman's Law, https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/) - Ron Kohavi
+* Twyman's Law, https://www.linkedin.com/pulse/twymans-law-ronny-kohavi/ (LinkedIn)- - Ron Kohavi
+* Twyman's Law and Controlled Experiments, http://bit.ly/twymanLaw (PDF) - Ron Kohavi 
 
 
